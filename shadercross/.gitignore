@@ -1,0 +1,3 @@
+build_temp/*
+build_temp/**
+lib/

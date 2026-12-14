@@ -1,0 +1,8 @@
+Pre-generated SDL3 Zig bindings in api/ and json/ are vendored from:
+
+  repo:    https://git.peterino.com/peterino/sdl3bind
+  commit:  98d543c0ee85311f03d7b3248afc1ce1e6e6a771
+  release: castholm/v0.6.1-3.4.20   (must match the SDL version vendored in ../SDL)
+
+To update: copy <release>/api and <release>/json from that repo over
+src/api and src/json, matching the castholm SDL release in ../SDL.

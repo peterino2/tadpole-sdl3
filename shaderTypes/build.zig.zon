@@ -1,0 +1,9 @@
+.{
+    .name = .shaderTypes,
+    .version = "0.0.0",
+    .dependencies = .{},
+    .paths = .{
+        "",
+    },
+    .fingerprint = 0x1079649dca1ffcc3,
+}

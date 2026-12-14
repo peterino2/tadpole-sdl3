@@ -1,0 +1,23 @@
+{
+  "header": "SDL_version.h",
+  "opaque_types": [],
+  "typedefs": [],
+  "function_pointers": [],
+  "c_type_aliases": [],
+  "enums": [],
+  "structs": [],
+  "unions": [],
+  "flags": [],
+  "functions": [
+    {
+      "name": "SDL_GetVersion",
+      "return_type": "int",
+      "parameters": []
+    },
+    {
+      "name": "SDL_GetRevision",
+      "return_type": "const char *",
+      "parameters": []
+    }
+  ]
+}

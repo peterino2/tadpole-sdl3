@@ -1,0 +1,8 @@
+SDL/api/
+SDL/json/
+SDL/tmp/
+archive/
+tmp/
+zig-out/
+zig-pkg/
+.zig-cache/

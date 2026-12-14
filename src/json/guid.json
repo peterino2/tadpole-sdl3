@@ -1,0 +1,51 @@
+{
+  "header": "SDL_guid.h",
+  "opaque_types": [],
+  "typedefs": [],
+  "function_pointers": [],
+  "c_type_aliases": [],
+  "enums": [],
+  "structs": [
+    {
+      "name": "SDL_GUID",
+      "fields": [
+        {
+          "name": "data",
+          "type": "Uint8[16]"
+        }
+      ]
+    }
+  ],
+  "unions": [],
+  "flags": [],
+  "functions": [
+    {
+      "name": "SDL_GUIDToString",
+      "return_type": "void",
+      "parameters": [
+        {
+          "name": "guid",
+          "type": "SDL_GUID"
+        },
+        {
+          "name": "pszGUID",
+          "type": "char *"
+        },
+        {
+          "name": "cbGUID",
+          "type": "int"
+        }
+      ]
+    },
+    {
+      "name": "SDL_StringToGUID",
+      "return_type": "SDL_GUID",
+      "parameters": [
+        {
+          "name": "pchGUID",
+          "type": "const char *"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1088 @@
+{
+  "header": "SDL_scancode.h",
+  "opaque_types": [],
+  "typedefs": [],
+  "function_pointers": [],
+  "c_type_aliases": [],
+  "enums": [
+    {
+      "name": "SDL_Scancode",
+      "values": [
+        {
+          "name": "SDL_SCANCODE_UNKNOWN",
+          "value": "0"
+        },
+        {
+          "name": "SDL_SCANCODE_A",
+          "value": "4"
+        },
+        {
+          "name": "SDL_SCANCODE_B",
+          "value": "5"
+        },
+        {
+          "name": "SDL_SCANCODE_C",
+          "value": "6"
+        },
+        {
+          "name": "SDL_SCANCODE_D",
+          "value": "7"
+        },
+        {
+          "name": "SDL_SCANCODE_E",
+          "value": "8"
+        },
+        {
+          "name": "SDL_SCANCODE_F",
+          "value": "9"
+        },
+        {
+          "name": "SDL_SCANCODE_G",
+          "value": "10"
+        },
+        {
+          "name": "SDL_SCANCODE_H",
+          "value": "11"
+        },
+        {
+          "name": "SDL_SCANCODE_I",
+          "value": "12"
+        },
+        {
+          "name": "SDL_SCANCODE_J",
+          "value": "13"
+        },
+        {
+          "name": "SDL_SCANCODE_K",
+          "value": "14"
+        },
+        {
+          "name": "SDL_SCANCODE_L",
+          "value": "15"
+        },
+        {
+          "name": "SDL_SCANCODE_M",
+          "value": "16"
+        },
+        {
+          "name": "SDL_SCANCODE_N",
+          "value": "17"
+        },
+        {
+          "name": "SDL_SCANCODE_O",
+          "value": "18"
+        },
+        {
+          "name": "SDL_SCANCODE_P",
+          "value": "19"
+        },
+        {
+          "name": "SDL_SCANCODE_Q",
+          "value": "20"
+        },
+        {
+          "name": "SDL_SCANCODE_R",
+          "value": "21"
+        },
+        {
+          "name": "SDL_SCANCODE_S",
+          "value": "22"
+        },
+        {
+          "name": "SDL_SCANCODE_T",
+          "value": "23"
+        },
+        {
+          "name": "SDL_SCANCODE_U",
+          "value": "24"
+        },
+        {
+          "name": "SDL_SCANCODE_V",
+          "value": "25"
+        },
+        {
+          "name": "SDL_SCANCODE_W",
+          "value": "26"
+        },
+        {
+          "name": "SDL_SCANCODE_X",
+          "value": "27"
+        },
+        {
+          "name": "SDL_SCANCODE_Y",
+          "value": "28"
+        },
+        {
+          "name": "SDL_SCANCODE_Z",
+          "value": "29"
+        },
+        {
+          "name": "SDL_SCANCODE_1",
+          "value": "30"
+        },
+        {
+          "name": "SDL_SCANCODE_2",
+          "value": "31"
+        },
+        {
+          "name": "SDL_SCANCODE_3",
+          "value": "32"
+        },
+        {
+          "name": "SDL_SCANCODE_4",
+          "value": "33"
+        },
+        {
+          "name": "SDL_SCANCODE_5",
+          "value": "34"
+        },
+        {
+          "name": "SDL_SCANCODE_6",
+          "value": "35"
+        },
+        {
+          "name": "SDL_SCANCODE_7",
+          "value": "36"
+        },
+        {
+          "name": "SDL_SCANCODE_8",
+          "value": "37"
+        },
+        {
+          "name": "SDL_SCANCODE_9",
+          "value": "38"
+        },
+        {
+          "name": "SDL_SCANCODE_0",
+          "value": "39"
+        },
+        {
+          "name": "SDL_SCANCODE_RETURN",
+          "value": "40"
+        },
+        {
+          "name": "SDL_SCANCODE_ESCAPE",
+          "value": "41"
+        },
+        {
+          "name": "SDL_SCANCODE_BACKSPACE",
+          "value": "42"
+        },
+        {
+          "name": "SDL_SCANCODE_TAB",
+          "value": "43"
+        },
+        {
+          "name": "SDL_SCANCODE_SPACE",
+          "value": "44"
+        },
+        {
+          "name": "SDL_SCANCODE_MINUS",
+          "value": "45"
+        },
+        {
+          "name": "SDL_SCANCODE_EQUALS",
+          "value": "46"
+        },
+        {
+          "name": "SDL_SCANCODE_LEFTBRACKET",
+          "value": "47"
+        },
+        {
+          "name": "SDL_SCANCODE_RIGHTBRACKET",
+          "value": "48"
+        },
+        {
+          "name": "SDL_SCANCODE_BACKSLASH",
+          "value": "49",
+          "comment": "Located at the lower left of the return key on ISO keyboards and at the right end of the QWERTY row on ANSI keyboards. Produces REVERSE SOLIDUS (backslash) and VERTICAL LINE in a US layout, REVERSE SOLIDUS and VERTICAL LINE in a UK Mac layout, NUMBER SIGN and TILDE in a UK Windows layout, DOLLAR SIGN and POUND SIGN in a Swiss German layout, NUMBER SIGN and APOSTROPHE in a German layout, GRAVE ACCENT and POUND SIGN in a French Mac layout, and ASTERISK and MICRO SIGN in a French Windows layout."
+        },
+        {
+          "name": "SDL_SCANCODE_NONUSHASH",
+          "value": "50",
+          "comment": "ISO USB keyboards actually use this code instead of 49 for the same key, but all OSes I've seen treat the two codes identically. So, as an implementor, unless your keyboard generates both of those codes and your OS treats them differently, you should generate SDL_SCANCODE_BACKSLASH instead of this code. As a user, you should not rely on this code because SDL will never generate it with most (all?) keyboards."
+        },
+        {
+          "name": "SDL_SCANCODE_SEMICOLON",
+          "value": "51"
+        },
+        {
+          "name": "SDL_SCANCODE_APOSTROPHE",
+          "value": "52"
+        },
+        {
+          "name": "SDL_SCANCODE_GRAVE",
+          "value": "53",
+          "comment": "Located in the top left corner (on both ANSI and ISO keyboards). Produces GRAVE ACCENT and TILDE in a US Windows layout and in US and UK Mac layouts on ANSI keyboards, GRAVE ACCENT and NOT SIGN in a UK Windows layout, SECTION SIGN and PLUS-MINUS SIGN in US and UK Mac layouts on ISO keyboards, SECTION SIGN and DEGREE SIGN in a Swiss German layout (Mac: only on ISO keyboards), CIRCUMFLEX ACCENT and DEGREE SIGN in a German layout (Mac: only on ISO keyboards), SUPERSCRIPT TWO and TILDE in a French Windows layout, COMMERCIAL AT and NUMBER SIGN in a French Mac layout on ISO keyboards, and LESS-THAN SIGN and GREATER-THAN SIGN in a Swiss German, German, or French Mac layout on ANSI keyboards."
+        },
+        {
+          "name": "SDL_SCANCODE_COMMA",
+          "value": "54"
+        },
+        {
+          "name": "SDL_SCANCODE_PERIOD",
+          "value": "55"
+        },
+        {
+          "name": "SDL_SCANCODE_SLASH",
+          "value": "56"
+        },
+        {
+          "name": "SDL_SCANCODE_CAPSLOCK",
+          "value": "57"
+        },
+        {
+          "name": "SDL_SCANCODE_F1",
+          "value": "58"
+        },
+        {
+          "name": "SDL_SCANCODE_F2",
+          "value": "59"
+        },
+        {
+          "name": "SDL_SCANCODE_F3",
+          "value": "60"
+        },
+        {
+          "name": "SDL_SCANCODE_F4",
+          "value": "61"
+        },
+        {
+          "name": "SDL_SCANCODE_F5",
+          "value": "62"
+        },
+        {
+          "name": "SDL_SCANCODE_F6",
+          "value": "63"
+        },
+        {
+          "name": "SDL_SCANCODE_F7",
+          "value": "64"
+        },
+        {
+          "name": "SDL_SCANCODE_F8",
+          "value": "65"
+        },
+        {
+          "name": "SDL_SCANCODE_F9",
+          "value": "66"
+        },
+        {
+          "name": "SDL_SCANCODE_F10",
+          "value": "67"
+        },
+        {
+          "name": "SDL_SCANCODE_F11",
+          "value": "68"
+        },
+        {
+          "name": "SDL_SCANCODE_F12",
+          "value": "69"
+        },
+        {
+          "name": "SDL_SCANCODE_PRINTSCREEN",
+          "value": "70"
+        },
+        {
+          "name": "SDL_SCANCODE_SCROLLLOCK",
+          "value": "71"
+        },
+        {
+          "name": "SDL_SCANCODE_PAUSE",
+          "value": "72"
+        },
+        {
+          "name": "SDL_SCANCODE_INSERT",
+          "value": "73",
+          "comment": "insert on PC, help on some Mac keyboards (but does send code 73, not 117)"
+        },
+        {
+          "name": "SDL_SCANCODE_HOME",
+          "value": "74"
+        },
+        {
+          "name": "SDL_SCANCODE_PAGEUP",
+          "value": "75"
+        },
+        {
+          "name": "SDL_SCANCODE_DELETE",
+          "value": "76"
+        },
+        {
+          "name": "SDL_SCANCODE_END",
+          "value": "77"
+        },
+        {
+          "name": "SDL_SCANCODE_PAGEDOWN",
+          "value": "78"
+        },
+        {
+          "name": "SDL_SCANCODE_RIGHT",
+          "value": "79"
+        },
+        {
+          "name": "SDL_SCANCODE_LEFT",
+          "value": "80"
+        },
+        {
+          "name": "SDL_SCANCODE_DOWN",
+          "value": "81"
+        },
+        {
+          "name": "SDL_SCANCODE_UP",
+          "value": "82"
+        },
+        {
+          "name": "SDL_SCANCODE_NUMLOCKCLEAR",
+          "value": "83",
+          "comment": "num lock on PC, clear on Mac keyboards"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_DIVIDE",
+          "value": "84"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_MULTIPLY",
+          "value": "85"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_MINUS",
+          "value": "86"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_PLUS",
+          "value": "87"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_ENTER",
+          "value": "88"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_1",
+          "value": "89"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_2",
+          "value": "90"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_3",
+          "value": "91"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_4",
+          "value": "92"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_5",
+          "value": "93"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_6",
+          "value": "94"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_7",
+          "value": "95"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_8",
+          "value": "96"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_9",
+          "value": "97"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_0",
+          "value": "98"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_PERIOD",
+          "value": "99"
+        },
+        {
+          "name": "SDL_SCANCODE_NONUSBACKSLASH",
+          "value": "100",
+          "comment": "This is the additional key that ISO keyboards have over ANSI ones, located between left shift and Z. Produces GRAVE ACCENT and TILDE in a US or UK Mac layout, REVERSE SOLIDUS (backslash) and VERTICAL LINE in a US or UK Windows layout, and LESS-THAN SIGN and GREATER-THAN SIGN in a Swiss German, German, or French layout."
+        },
+        {
+          "name": "SDL_SCANCODE_APPLICATION",
+          "value": "101",
+          "comment": "windows contextual menu, compose"
+        },
+        {
+          "name": "SDL_SCANCODE_POWER",
+          "value": "102",
+          "comment": "The USB document says this is a status flag, not a physical key - but some Mac keyboards do have a power key."
+        },
+        {
+          "name": "SDL_SCANCODE_KP_EQUALS",
+          "value": "103"
+        },
+        {
+          "name": "SDL_SCANCODE_F13",
+          "value": "104"
+        },
+        {
+          "name": "SDL_SCANCODE_F14",
+          "value": "105"
+        },
+        {
+          "name": "SDL_SCANCODE_F15",
+          "value": "106"
+        },
+        {
+          "name": "SDL_SCANCODE_F16",
+          "value": "107"
+        },
+        {
+          "name": "SDL_SCANCODE_F17",
+          "value": "108"
+        },
+        {
+          "name": "SDL_SCANCODE_F18",
+          "value": "109"
+        },
+        {
+          "name": "SDL_SCANCODE_F19",
+          "value": "110"
+        },
+        {
+          "name": "SDL_SCANCODE_F20",
+          "value": "111"
+        },
+        {
+          "name": "SDL_SCANCODE_F21",
+          "value": "112"
+        },
+        {
+          "name": "SDL_SCANCODE_F22",
+          "value": "113"
+        },
+        {
+          "name": "SDL_SCANCODE_F23",
+          "value": "114"
+        },
+        {
+          "name": "SDL_SCANCODE_F24",
+          "value": "115"
+        },
+        {
+          "name": "SDL_SCANCODE_EXECUTE",
+          "value": "116"
+        },
+        {
+          "name": "SDL_SCANCODE_HELP",
+          "value": "117",
+          "comment": "AL Integrated Help Center"
+        },
+        {
+          "name": "SDL_SCANCODE_MENU",
+          "value": "118",
+          "comment": "Menu (show menu)"
+        },
+        {
+          "name": "SDL_SCANCODE_SELECT",
+          "value": "119"
+        },
+        {
+          "name": "SDL_SCANCODE_STOP",
+          "value": "120",
+          "comment": "AC Stop"
+        },
+        {
+          "name": "SDL_SCANCODE_AGAIN",
+          "value": "121",
+          "comment": "AC Redo/Repeat"
+        },
+        {
+          "name": "SDL_SCANCODE_UNDO",
+          "value": "122",
+          "comment": "AC Undo"
+        },
+        {
+          "name": "SDL_SCANCODE_CUT",
+          "value": "123",
+          "comment": "AC Cut"
+        },
+        {
+          "name": "SDL_SCANCODE_COPY",
+          "value": "124",
+          "comment": "AC Copy"
+        },
+        {
+          "name": "SDL_SCANCODE_PASTE",
+          "value": "125",
+          "comment": "AC Paste"
+        },
+        {
+          "name": "SDL_SCANCODE_FIND",
+          "value": "126",
+          "comment": "AC Find"
+        },
+        {
+          "name": "SDL_SCANCODE_MUTE",
+          "value": "127"
+        },
+        {
+          "name": "SDL_SCANCODE_VOLUMEUP",
+          "value": "128"
+        },
+        {
+          "name": "SDL_SCANCODE_VOLUMEDOWN",
+          "value": "129"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_COMMA",
+          "value": "133"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_EQUALSAS400",
+          "value": "134"
+        },
+        {
+          "name": "SDL_SCANCODE_INTERNATIONAL1",
+          "value": "135",
+          "comment": "used on Asian keyboards, see footnotes in USB doc"
+        },
+        {
+          "name": "SDL_SCANCODE_INTERNATIONAL2",
+          "value": "136"
+        },
+        {
+          "name": "SDL_SCANCODE_INTERNATIONAL3",
+          "value": "137",
+          "comment": "Yen"
+        },
+        {
+          "name": "SDL_SCANCODE_INTERNATIONAL4",
+          "value": "138"
+        },
+        {
+          "name": "SDL_SCANCODE_INTERNATIONAL5",
+          "value": "139"
+        },
+        {
+          "name": "SDL_SCANCODE_INTERNATIONAL6",
+          "value": "140"
+        },
+        {
+          "name": "SDL_SCANCODE_INTERNATIONAL7",
+          "value": "141"
+        },
+        {
+          "name": "SDL_SCANCODE_INTERNATIONAL8",
+          "value": "142"
+        },
+        {
+          "name": "SDL_SCANCODE_INTERNATIONAL9",
+          "value": "143"
+        },
+        {
+          "name": "SDL_SCANCODE_LANG1",
+          "value": "144",
+          "comment": "Hangul/English toggle"
+        },
+        {
+          "name": "SDL_SCANCODE_LANG2",
+          "value": "145",
+          "comment": "Hanja conversion"
+        },
+        {
+          "name": "SDL_SCANCODE_LANG3",
+          "value": "146",
+          "comment": "Katakana"
+        },
+        {
+          "name": "SDL_SCANCODE_LANG4",
+          "value": "147",
+          "comment": "Hiragana"
+        },
+        {
+          "name": "SDL_SCANCODE_LANG5",
+          "value": "148",
+          "comment": "Zenkaku/Hankaku"
+        },
+        {
+          "name": "SDL_SCANCODE_LANG6",
+          "value": "149",
+          "comment": "reserved"
+        },
+        {
+          "name": "SDL_SCANCODE_LANG7",
+          "value": "150",
+          "comment": "reserved"
+        },
+        {
+          "name": "SDL_SCANCODE_LANG8",
+          "value": "151",
+          "comment": "reserved"
+        },
+        {
+          "name": "SDL_SCANCODE_LANG9",
+          "value": "152",
+          "comment": "reserved"
+        },
+        {
+          "name": "SDL_SCANCODE_ALTERASE",
+          "value": "153",
+          "comment": "Erase-Eaze"
+        },
+        {
+          "name": "SDL_SCANCODE_SYSREQ",
+          "value": "154"
+        },
+        {
+          "name": "SDL_SCANCODE_CANCEL",
+          "value": "155",
+          "comment": "AC Cancel"
+        },
+        {
+          "name": "SDL_SCANCODE_CLEAR",
+          "value": "156"
+        },
+        {
+          "name": "SDL_SCANCODE_PRIOR",
+          "value": "157"
+        },
+        {
+          "name": "SDL_SCANCODE_RETURN2",
+          "value": "158"
+        },
+        {
+          "name": "SDL_SCANCODE_SEPARATOR",
+          "value": "159"
+        },
+        {
+          "name": "SDL_SCANCODE_OUT",
+          "value": "160"
+        },
+        {
+          "name": "SDL_SCANCODE_OPER",
+          "value": "161"
+        },
+        {
+          "name": "SDL_SCANCODE_CLEARAGAIN",
+          "value": "162"
+        },
+        {
+          "name": "SDL_SCANCODE_CRSEL",
+          "value": "163"
+        },
+        {
+          "name": "SDL_SCANCODE_EXSEL",
+          "value": "164"
+        },
+        {
+          "name": "SDL_SCANCODE_FRONT",
+          "value": "165",
+          "comment": "Front (Sun keyboards)"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_00",
+          "value": "176"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_000",
+          "value": "177"
+        },
+        {
+          "name": "SDL_SCANCODE_THOUSANDSSEPARATOR",
+          "value": "178"
+        },
+        {
+          "name": "SDL_SCANCODE_DECIMALSEPARATOR",
+          "value": "179"
+        },
+        {
+          "name": "SDL_SCANCODE_CURRENCYUNIT",
+          "value": "180"
+        },
+        {
+          "name": "SDL_SCANCODE_CURRENCYSUBUNIT",
+          "value": "181"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_LEFTPAREN",
+          "value": "182"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_RIGHTPAREN",
+          "value": "183"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_LEFTBRACE",
+          "value": "184"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_RIGHTBRACE",
+          "value": "185"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_TAB",
+          "value": "186"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_BACKSPACE",
+          "value": "187"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_A",
+          "value": "188"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_B",
+          "value": "189"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_C",
+          "value": "190"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_D",
+          "value": "191"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_E",
+          "value": "192"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_F",
+          "value": "193"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_XOR",
+          "value": "194"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_POWER",
+          "value": "195"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_PERCENT",
+          "value": "196"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_LESS",
+          "value": "197"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_GREATER",
+          "value": "198"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_AMPERSAND",
+          "value": "199"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_DBLAMPERSAND",
+          "value": "200"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_VERTICALBAR",
+          "value": "201"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_DBLVERTICALBAR",
+          "value": "202"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_COLON",
+          "value": "203"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_HASH",
+          "value": "204"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_SPACE",
+          "value": "205"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_AT",
+          "value": "206"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_EXCLAM",
+          "value": "207"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_MEMSTORE",
+          "value": "208"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_MEMRECALL",
+          "value": "209"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_MEMCLEAR",
+          "value": "210"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_MEMADD",
+          "value": "211"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_MEMSUBTRACT",
+          "value": "212"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_MEMMULTIPLY",
+          "value": "213"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_MEMDIVIDE",
+          "value": "214"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_PLUSMINUS",
+          "value": "215"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_CLEAR",
+          "value": "216"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_CLEARENTRY",
+          "value": "217"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_BINARY",
+          "value": "218"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_OCTAL",
+          "value": "219"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_DECIMAL",
+          "value": "220"
+        },
+        {
+          "name": "SDL_SCANCODE_KP_HEXADECIMAL",
+          "value": "221"
+        },
+        {
+          "name": "SDL_SCANCODE_LCTRL",
+          "value": "224"
+        },
+        {
+          "name": "SDL_SCANCODE_LSHIFT",
+          "value": "225"
+        },
+        {
+          "name": "SDL_SCANCODE_LALT",
+          "value": "226",
+          "comment": "alt, option"
+        },
+        {
+          "name": "SDL_SCANCODE_LGUI",
+          "value": "227",
+          "comment": "windows, command (apple), meta"
+        },
+        {
+          "name": "SDL_SCANCODE_RCTRL",
+          "value": "228"
+        },
+        {
+          "name": "SDL_SCANCODE_RSHIFT",
+          "value": "229"
+        },
+        {
+          "name": "SDL_SCANCODE_RALT",
+          "value": "230",
+          "comment": "alt gr, option"
+        },
+        {
+          "name": "SDL_SCANCODE_RGUI",
+          "value": "231",
+          "comment": "windows, command (apple), meta"
+        },
+        {
+          "name": "SDL_SCANCODE_MODE",
+          "value": "257",
+          "comment": "I'm not sure if this is really not covered by any of the above, but since there's a special SDL_KMOD_MODE for it I'm adding it here"
+        },
+        {
+          "name": "SDL_SCANCODE_SLEEP",
+          "value": "258",
+          "comment": "Sleep"
+        },
+        {
+          "name": "SDL_SCANCODE_WAKE",
+          "value": "259",
+          "comment": "Wake"
+        },
+        {
+          "name": "SDL_SCANCODE_CHANNEL_INCREMENT",
+          "value": "260",
+          "comment": "Channel Increment"
+        },
+        {
+          "name": "SDL_SCANCODE_CHANNEL_DECREMENT",
+          "value": "261",
+          "comment": "Channel Decrement"
+        },
+        {
+          "name": "SDL_SCANCODE_MEDIA_PLAY",
+          "value": "262",
+          "comment": "Play"
+        },
+        {
+          "name": "SDL_SCANCODE_MEDIA_PAUSE",
+          "value": "263",
+          "comment": "Pause"
+        },
+        {
+          "name": "SDL_SCANCODE_MEDIA_RECORD",
+          "value": "264",
+          "comment": "Record"
+        },
+        {
+          "name": "SDL_SCANCODE_MEDIA_FAST_FORWARD",
+          "value": "265",
+          "comment": "Fast Forward"
+        },
+        {
+          "name": "SDL_SCANCODE_MEDIA_REWIND",
+          "value": "266",
+          "comment": "Rewind"
+        },
+        {
+          "name": "SDL_SCANCODE_MEDIA_NEXT_TRACK",
+          "value": "267",
+          "comment": "Next Track"
+        },
+        {
+          "name": "SDL_SCANCODE_MEDIA_PREVIOUS_TRACK",
+          "value": "268",
+          "comment": "Previous Track"
+        },
+        {
+          "name": "SDL_SCANCODE_MEDIA_STOP",
+          "value": "269",
+          "comment": "Stop"
+        },
+        {
+          "name": "SDL_SCANCODE_MEDIA_EJECT",
+          "value": "270",
+          "comment": "Eject"
+        },
+        {
+          "name": "SDL_SCANCODE_MEDIA_PLAY_PAUSE",
+          "value": "271",
+          "comment": "Play / Pause"
+        },
+        {
+          "name": "SDL_SCANCODE_MEDIA_SELECT",
+          "value": "272"
+        },
+        {
+          "name": "SDL_SCANCODE_AC_NEW",
+          "value": "273",
+          "comment": "AC New"
+        },
+        {
+          "name": "SDL_SCANCODE_AC_OPEN",
+          "value": "274",
+          "comment": "AC Open"
+        },
+        {
+          "name": "SDL_SCANCODE_AC_CLOSE",
+          "value": "275",
+          "comment": "AC Close"
+        },
+        {
+          "name": "SDL_SCANCODE_AC_EXIT",
+          "value": "276",
+          "comment": "AC Exit"
+        },
+        {
+          "name": "SDL_SCANCODE_AC_SAVE",
+          "value": "277",
+          "comment": "AC Save"
+        },
+        {
+          "name": "SDL_SCANCODE_AC_PRINT",
+          "value": "278",
+          "comment": "AC Print"
+        },
+        {
+          "name": "SDL_SCANCODE_AC_PROPERTIES",
+          "value": "279",
+          "comment": "AC Properties"
+        },
+        {
+          "name": "SDL_SCANCODE_AC_SEARCH",
+          "value": "280",
+          "comment": "AC Search"
+        },
+        {
+          "name": "SDL_SCANCODE_AC_HOME",
+          "value": "281",
+          "comment": "AC Home"
+        },
+        {
+          "name": "SDL_SCANCODE_AC_BACK",
+          "value": "282",
+          "comment": "AC Back"
+        },
+        {
+          "name": "SDL_SCANCODE_AC_FORWARD",
+          "value": "283",
+          "comment": "AC Forward"
+        },
+        {
+          "name": "SDL_SCANCODE_AC_STOP",
+          "value": "284",
+          "comment": "AC Stop"
+        },
+        {
+          "name": "SDL_SCANCODE_AC_REFRESH",
+          "value": "285",
+          "comment": "AC Refresh"
+        },
+        {
+          "name": "SDL_SCANCODE_AC_BOOKMARKS",
+          "value": "286",
+          "comment": "AC Bookmarks"
+        },
+        {
+          "name": "SDL_SCANCODE_SOFTLEFT",
+          "value": "287",
+          "comment": "Usually situated below the display on phones and used as a multi-function feature key for selecting a software defined function shown on the bottom left of the display."
+        },
+        {
+          "name": "SDL_SCANCODE_SOFTRIGHT",
+          "value": "288",
+          "comment": "Usually situated below the display on phones and used as a multi-function feature key for selecting a software defined function shown on the bottom right of the display."
+        },
+        {
+          "name": "SDL_SCANCODE_CALL",
+          "value": "289",
+          "comment": "Used for accepting phone calls."
+        },
+        {
+          "name": "SDL_SCANCODE_ENDCALL",
+          "value": "290",
+          "comment": "Used for rejecting phone calls."
+        },
+        {
+          "name": "SDL_SCANCODE_RESERVED",
+          "value": "400",
+          "comment": "400-500 reserved for dynamic keycodes"
+        },
+        {
+          "name": "SDL_SCANCODE_COUNT",
+          "value": "512",
+          "comment": "not a key, just marks the number of scancodes for array bounds"
+        }
+      ]
+    }
+  ],
+  "structs": [],
+  "unions": [],
+  "flags": [],
+  "functions": []
+}

@@ -1,0 +1,11 @@
+.{
+    .name = .spvreflect,
+    .version = "0.0.0",
+    .dependencies = .{
+        .bh = .{ .path = "../../bh" },
+    },
+    .paths = .{
+        "",
+    },
+    .fingerprint = 0x77801c18119671a4,
+}
