@@ -110,7 +110,7 @@ pub fn build(b: *std.Build) void {
     });
     sdl_c.addIncludePath(b.path("SDL/include"));
     if (opts.target.result.os.tag == .windows) {
-        sdl_c.addCFlags(&.{ "-U_FORTIFY_SOURCE", "-D_FORTIFY_SOURCE=0" });
+        sdl_c.defineCMacro("_FORTIFY_SOURCE", "0");
     }
     mod.addImport("sdl_c", sdl_c.createModule());
 
