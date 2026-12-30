@@ -38,7 +38,7 @@ pub const AppResult = enum {
 
 pub const Window = video.Window;
 pub const Event = events_api.Event;
-pub const EventType = events_api.Event;
+pub const EventType = events_api.EventType;
 pub const Rect = video.Rect;
 
 pub fn init(options: InitOptions) !void {
