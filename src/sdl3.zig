@@ -1,5 +1,4 @@
 pub const c = @import("c.zig").c;
-pub const events = @import("events.zig");
 pub const events_api = @import("api/events.zig");
 pub const error_api = @import("api/error.zig");
 pub const gamepad = @import("api/gamepad.zig");
@@ -39,6 +38,7 @@ pub const AppResult = enum {
 
 pub const Window = video.Window;
 pub const Event = events_api.Event;
+pub const EventType = events_api.Event;
 pub const Rect = video.Rect;
 
 pub fn init(options: InitOptions) !void {
@@ -47,11 +47,17 @@ pub fn init(options: InitOptions) !void {
     }
 }
 
-pub const EventType = events;
+pub const EventWrapped = struct {
+    event: Event,
 
-var gLastEvent: Event = undefined;
-pub fn pollEvent() ?*Event {
-    if (events_api.pollEvent(&gLastEvent)) {
+    pub fn getEvent(self: @This()) EventType {
+        return @bitCast(self.event._type);
+    }
+};
+
+var gLastEvent: EventWrapped = undefined;
+pub fn pollEvent() ?*EventWrapped {
+    if (events_api.pollEvent(&gLastEvent.event)) {
         return &gLastEvent;
     }
     return null;
